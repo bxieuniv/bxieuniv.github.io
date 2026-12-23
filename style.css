@@ -162,3 +162,6 @@ body.archive {background:#f3f7f8;color:#203b4b;line-height:1.75}
 }
 
 .archive .archive-content > br {display:none}
+
+/* Inline mathematical notation in publication titles */
+.paper-title math {font-size:1em;vertical-align:middle}
