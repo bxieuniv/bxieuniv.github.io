@@ -54,3 +54,111 @@
   .hero::before{background-size:820px auto;background-position:65% center;opacity:.65}
   .hero::after{background:linear-gradient(125deg,rgba(9,24,59,.24),transparent)}
 }
+
+/* v3 — probability-inspired navigation; preserve v2 hero */
+.top{position:relative;top:auto}.top .wrap{display:flex;min-height:64px;padding:0;justify-content:space-between}.top .language{border:1px solid #b7d1db;border-radius:6px;padding:6px 14px;text-decoration:none;font-weight:650;font-size:14px}.research-nav{position:sticky;top:0;z-index:9;background:#eaf5fa;border-bottom:1px solid #bed8e3;box-shadow:0 4px 12px #173d5010}.nav-grid{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:9px;padding:12px 0}.nav-tile{position:relative;isolation:isolate;overflow:hidden;min-height:84px;border:1px solid #bdd5e3;border-radius:7px;padding:10px 14px;background:linear-gradient(120deg,#f8fcff,#e2f3f4);color:#173e63;text-decoration:none;display:flex;flex-direction:column;justify-content:center;box-shadow:0 1px 3px #1234560a}.nav-tile::before{content:"";position:absolute;inset:0;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20504%2080%22%3E%3Cpolyline%20points%3D%220.0%2C40.0%203.5%2C36.9%207.0%2C34.1%2010.5%2C31.0%2014.0%2C31.9%2017.5%2C34.1%2021.0%2C33.2%2024.5%2C32.9%2028.0%2C29.6%2031.5%2C30.0%2035.0%2C29.6%2038.5%2C32.9%2042.0%2C38.8%2045.5%2C38.8%2049.0%2C37.2%2052.5%2C37.2%2056.0%2C36.0%2059.5%2C34.6%2063.0%2C36.2%2066.5%2C36.4%2070.0%2C37.5%2073.5%2C34.6%2077.0%2C34.5%2080.5%2C33.2%2084.0%2C35.9%2087.5%2C36.6%2091.0%2C36.5%2094.5%2C36.3%2098.0%2C37.2%20101.5%2C36.3%20105.0%2C34.4%20108.5%2C33.0%20112.0%2C33.6%20115.5%2C34.2%20119.0%2C30.8%20122.5%2C27.3%20126.0%2C28.5%20129.5%2C28.7%20133.0%2C30.6%20136.5%2C32.0%20140.0%2C31.6%20143.5%2C31.9%20147.0%2C32.3%20150.5%2C30.6%20154.0%2C27.3%20157.5%2C29.4%20161.0%2C30.2%20164.5%2C28.8%20168.0%2C29.8%20171.5%2C30.0%20175.0%2C32.0%20178.5%2C34.8%20182.0%2C38.3%20185.5%2C39.1%20189.0%2C41.5%20192.5%2C39.6%20196.0%2C37.3%20199.5%2C34.9%20203.0%2C35.3%20206.5%2C36.5%20210.0%2C36.0%20213.5%2C36.5%20217.0%2C38.1%20220.5%2C38.0%20224.0%2C35.9%20227.5%2C35.3%20231.0%2C35.8%20234.5%2C37.8%20238.0%2C39.9%20241.5%2C40.2%20245.0%2C42.4%20248.5%2C42.5%20252.0%2C44.2%20255.5%2C45.8%20259.0%2C49.9%20262.5%2C48.3%20266.0%2C46.6%20269.5%2C47.1%20273.0%2C50.9%20276.5%2C49.9%20280.0%2C49.5%20283.5%2C51.6%20287.0%2C56.0%20290.5%2C55.1%20294.0%2C57.0%20297.5%2C60.3%20301.0%2C62.6%20304.5%2C62.7%20308.0%2C65.3%20311.5%2C64.9%20315.0%2C62.4%20318.5%2C61.3%20322.0%2C62.4%20325.5%2C61.9%20329.0%2C60.4%20332.5%2C56.7%20336.0%2C53.3%20339.5%2C56.0%20343.0%2C54.6%20346.5%2C53.6%20350.0%2C52.9%20353.5%2C54.6%20357.0%2C50.6%20360.5%2C50.2%20364.0%2C50.8%20367.5%2C48.7%20371.0%2C48.3%20374.5%2C50.2%20378.0%2C47.5%20381.5%2C45.3%20385.0%2C46.3%20388.5%2C43.4%20392.0%2C43.7%20395.5%2C41.9%20399.0%2C39.6%20402.5%2C40.3%20406.0%2C43.9%20409.5%2C45.3%20413.0%2C45.9%20416.5%2C45.4%20420.0%2C45.3%20423.5%2C43.9%20427.0%2C42.8%20430.5%2C42.4%20434.0%2C43.1%20437.5%2C41.2%20441.0%2C43.0%20444.5%2C46.6%20448.0%2C47.7%20451.5%2C50.2%20455.0%2C49.9%20458.5%2C46.4%20462.0%2C45.2%20465.5%2C43.5%20469.0%2C41.1%20472.5%2C38.7%20476.0%2C39.1%20479.5%2C38.5%20483.0%2C39.2%20486.5%2C39.7%20490.0%2C36.8%20493.5%2C40.2%20497.0%2C40.3%20500.5%2C42.4%20504.0%2C42.2%22%20stroke%3D%22%230f7e9a%22%20stroke-width%3D%221.15%22%20opacity%3D%22.22%22%20fill%3D%22none%22%2F%3E%3Cpolyline%20points%3D%220.0%2C40.0%203.5%2C41.2%207.0%2C40.5%2010.5%2C38.1%2014.0%2C35.5%2017.5%2C34.1%2021.0%2C35.0%2024.5%2C36.7%2028.0%2C38.6%2031.5%2C37.8%2035.0%2C39.9%2038.5%2C38.8%2042.0%2C37.8%2045.5%2C37.3%2049.0%2C37.7%2052.5%2C36.0%2056.0%2C33.2%2059.5%2C32.8%2063.0%2C34.1%2066.5%2C32.7%2070.0%2C31.0%2073.5%2C32.4%2077.0%2C29.4%2080.5%2C27.4%2084.0%2C28.0%2087.5%2C25.6%2091.0%2C24.3%2094.5%2C21.8%2098.0%2C22.2%20101.5%2C20.1%20105.0%2C22.3%20108.5%2C21.3%20112.0%2C21.3%20115.5%2C20.2%20119.0%2C18.8%20122.5%2C17.4%20126.0%2C19.7%20129.5%2C21.1%20133.0%2C19.6%20136.5%2C17.3%20140.0%2C18.9%20143.5%2C21.1%20147.0%2C18.2%20150.5%2C18.9%20154.0%2C18.8%20157.5%2C17.0%20161.0%2C16.6%20164.5%2C15.5%20168.0%2C16.8%20171.5%2C13.9%20175.0%2C12.1%20178.5%2C11.7%20182.0%2C11.0%20185.5%2C7.4%20189.0%2C8.1%20192.5%2C6.9%20196.0%2C8.0%20199.5%2C6.3%20203.0%2C8.4%20206.5%2C8.0%20210.0%2C9.2%20213.5%2C10.2%20217.0%2C10.3%20220.5%2C10.0%20224.0%2C9.3%20227.5%2C8.6%20231.0%2C10.0%20234.5%2C11.4%20238.0%2C7.9%20241.5%2C9.0%20245.0%2C9.3%20248.5%2C9.2%20252.0%2C10.4%20255.5%2C5.6%20259.0%2C6.3%20262.5%2C5.0%20266.0%2C5.5%20269.5%2C5.0%20273.0%2C5.0%20276.5%2C5.0%20280.0%2C5.0%20283.5%2C5.0%20287.0%2C5.0%20290.5%2C5.4%20294.0%2C5.9%20297.5%2C5.1%20301.0%2C5.0%20304.5%2C5.0%20308.0%2C5.0%20311.5%2C5.0%20315.0%2C5.0%20318.5%2C5.2%20322.0%2C6.0%20325.5%2C11.3%20329.0%2C10.6%20332.5%2C9.3%20336.0%2C9.4%20339.5%2C8.4%20343.0%2C10.1%20346.5%2C8.8%20350.0%2C10.5%20353.5%2C7.8%20357.0%2C11.0%20360.5%2C14.8%20364.0%2C15.7%20367.5%2C11.7%20371.0%2C15.6%20374.5%2C19.2%20378.0%2C16.6%20381.5%2C12.7%20385.0%2C12.0%20388.5%2C13.2%20392.0%2C14.5%20395.5%2C15.0%20399.0%2C15.4%20402.5%2C17.1%20406.0%2C16.2%20409.5%2C17.0%20413.0%2C21.1%20416.5%2C22.1%20420.0%2C19.6%20423.5%2C19.3%20427.0%2C20.2%20430.5%2C22.1%20434.0%2C24.1%20437.5%2C26.6%20441.0%2C25.1%20444.5%2C25.0%20448.0%2C26.2%20451.5%2C28.0%20455.0%2C25.1%20458.5%2C22.4%20462.0%2C22.6%20465.5%2C23.6%20469.0%2C24.0%20472.5%2C24.5%20476.0%2C24.4%20479.5%2C24.8%20483.0%2C23.7%20486.5%2C23.5%20490.0%2C22.4%20493.5%2C24.8%20497.0%2C26.6%20500.5%2C28.8%20504.0%2C27.9%22%20stroke%3D%22%232a70a6%22%20stroke-width%3D%221.15%22%20opacity%3D%22.22%22%20fill%3D%22none%22%2F%3E%3Cpolyline%20points%3D%220.0%2C40.0%203.5%2C42.5%207.0%2C40.8%2010.5%2C42.4%2014.0%2C40.4%2017.5%2C42.7%2021.0%2C40.7%2024.5%2C39.0%2028.0%2C40.1%2031.5%2C40.5%2035.0%2C39.9%2038.5%2C38.9%2042.0%2C39.1%2045.5%2C40.4%2049.0%2C38.3%2052.5%2C39.2%2056.0%2C37.5%2059.5%2C35.1%2063.0%2C36.0%2066.5%2C34.9%2070.0%2C34.0%2073.5%2C36.2%2077.0%2C37.0%2080.5%2C38.9%2084.0%2C40.3%2087.5%2C42.1%2091.0%2C44.2%2094.5%2C43.0%2098.0%2C42.8%20101.5%2C43.5%20105.0%2C41.4%20108.5%2C43.0%20112.0%2C42.3%20115.5%2C40.3%20119.0%2C40.3%20122.5%2C39.8%20126.0%2C38.0%20129.5%2C36.0%20133.0%2C35.0%20136.5%2C36.5%20140.0%2C41.4%20143.5%2C39.6%20147.0%2C43.5%20150.5%2C41.7%20154.0%2C40.5%20157.5%2C39.4%20161.0%2C40.4%20164.5%2C41.6%20168.0%2C42.8%20171.5%2C43.9%20175.0%2C43.5%20178.5%2C41.2%20182.0%2C41.3%20185.5%2C41.1%20189.0%2C41.5%20192.5%2C41.4%20196.0%2C39.0%20199.5%2C37.2%20203.0%2C35.9%20206.5%2C38.0%20210.0%2C36.6%20213.5%2C36.1%20217.0%2C34.7%20220.5%2C32.4%20224.0%2C34.0%20227.5%2C37.0%20231.0%2C35.4%20234.5%2C36.4%20238.0%2C34.4%20241.5%2C34.6%20245.0%2C31.1%20248.5%2C31.4%20252.0%2C30.3%20255.5%2C30.4%20259.0%2C25.3%20262.5%2C25.9%20266.0%2C23.0%20269.5%2C24.8%20273.0%2C25.0%20276.5%2C27.9%20280.0%2C28.9%20283.5%2C25.4%20287.0%2C22.5%20290.5%2C24.5%20294.0%2C25.8%20297.5%2C29.8%20301.0%2C29.2%20304.5%2C30.7%20308.0%2C32.1%20311.5%2C33.9%20315.0%2C33.8%20318.5%2C32.8%20322.0%2C32.5%20325.5%2C36.3%20329.0%2C33.8%20332.5%2C33.0%20336.0%2C33.4%20339.5%2C31.6%20343.0%2C33.8%20346.5%2C35.9%20350.0%2C34.6%20353.5%2C33.7%20357.0%2C34.3%20360.5%2C33.4%20364.0%2C35.0%20367.5%2C35.9%20371.0%2C34.0%20374.5%2C34.2%20378.0%2C33.0%20381.5%2C34.0%20385.0%2C34.5%20388.5%2C37.2%20392.0%2C41.1%20395.5%2C39.4%20399.0%2C39.7%20402.5%2C41.1%20406.0%2C41.7%20409.5%2C40.8%20413.0%2C37.9%20416.5%2C36.2%20420.0%2C35.6%20423.5%2C36.5%20427.0%2C34.8%20430.5%2C34.9%20434.0%2C34.7%20437.5%2C36.9%20441.0%2C36.0%20444.5%2C39.3%20448.0%2C35.3%20451.5%2C35.7%20455.0%2C36.0%20458.5%2C35.9%20462.0%2C37.2%20465.5%2C36.5%20469.0%2C34.1%20472.5%2C30.1%20476.0%2C27.4%20479.5%2C26.3%20483.0%2C29.0%20486.5%2C29.0%20490.0%2C31.7%20493.5%2C32.5%20497.0%2C32.5%20500.5%2C28.8%20504.0%2C25.4%22%20stroke%3D%22%23b48b38%22%20stroke-width%3D%221.15%22%20opacity%3D%22.22%22%20fill%3D%22none%22%2F%3E%3Cpolyline%20points%3D%220.0%2C40.0%203.5%2C40.7%207.0%2C39.4%2010.5%2C39.0%2014.0%2C37.1%2017.5%2C36.8%2021.0%2C36.7%2024.5%2C35.6%2028.0%2C33.4%2031.5%2C33.3%2035.0%2C34.7%2038.5%2C38.0%2042.0%2C39.7%2045.5%2C38.5%2049.0%2C39.4%2052.5%2C40.6%2056.0%2C40.3%2059.5%2C39.9%2063.0%2C40.3%2066.5%2C41.1%2070.0%2C43.2%2073.5%2C44.2%2077.0%2C48.2%2080.5%2C49.1%2084.0%2C52.6%2087.5%2C49.4%2091.0%2C49.7%2094.5%2C51.4%2098.0%2C47.5%20101.5%2C50.1%20105.0%2C48.3%20108.5%2C49.5%20112.0%2C50.6%20115.5%2C45.8%20119.0%2C47.6%20122.5%2C44.8%20126.0%2C41.8%20129.5%2C47.3%20133.0%2C49.8%20136.5%2C53.5%20140.0%2C51.4%20143.5%2C50.2%20147.0%2C51.5%20150.5%2C48.3%20154.0%2C47.3%20157.5%2C49.8%20161.0%2C49.8%20164.5%2C53.3%20168.0%2C49.9%20171.5%2C49.5%20175.0%2C49.5%20178.5%2C50.3%20182.0%2C47.9%20185.5%2C46.7%20189.0%2C45.7%20192.5%2C45.3%20196.0%2C42.6%20199.5%2C45.7%20203.0%2C46.4%20206.5%2C48.3%20210.0%2C48.0%20213.5%2C46.4%20217.0%2C46.2%20220.5%2C50.5%20224.0%2C52.7%20227.5%2C52.5%20231.0%2C51.3%20234.5%2C54.1%20238.0%2C53.7%20241.5%2C53.7%20245.0%2C51.7%20248.5%2C50.7%20252.0%2C51.7%20255.5%2C48.9%20259.0%2C50.9%20262.5%2C51.4%20266.0%2C52.1%20269.5%2C52.0%20273.0%2C53.7%20276.5%2C57.9%20280.0%2C55.1%20283.5%2C55.6%20287.0%2C54.1%20290.5%2C58.9%20294.0%2C60.3%20297.5%2C56.1%20301.0%2C52.8%20304.5%2C52.9%20308.0%2C52.1%20311.5%2C51.7%20315.0%2C51.0%20318.5%2C53.2%20322.0%2C54.4%20325.5%2C53.7%20329.0%2C51.7%20332.5%2C53.6%20336.0%2C51.8%20339.5%2C52.2%20343.0%2C52.5%20346.5%2C55.1%20350.0%2C53.5%20353.5%2C54.3%20357.0%2C52.6%20360.5%2C50.3%20364.0%2C50.2%20367.5%2C51.7%20371.0%2C51.5%20374.5%2C52.4%20378.0%2C53.4%20381.5%2C49.8%20385.0%2C51.4%20388.5%2C48.7%20392.0%2C48.3%20395.5%2C51.3%20399.0%2C53.8%20402.5%2C54.3%20406.0%2C52.5%20409.5%2C50.8%20413.0%2C48.4%20416.5%2C51.8%20420.0%2C54.1%20423.5%2C54.0%20427.0%2C53.5%20430.5%2C50.9%20434.0%2C50.6%20437.5%2C51.1%20441.0%2C47.6%20444.5%2C47.2%20448.0%2C49.5%20451.5%2C52.8%20455.0%2C51.7%20458.5%2C49.2%20462.0%2C51.7%20465.5%2C53.2%20469.0%2C55.0%20472.5%2C54.9%20476.0%2C53.1%20479.5%2C50.0%20483.0%2C50.2%20486.5%2C53.5%20490.0%2C57.9%20493.5%2C59.5%20497.0%2C58.5%20500.5%2C59.7%20504.0%2C56.3%22%20stroke%3D%22%23279e9c%22%20stroke-width%3D%221.15%22%20opacity%3D%22.22%22%20fill%3D%22none%22%2F%3E%3Cpolyline%20points%3D%220.0%2C40.0%203.5%2C39.6%207.0%2C40.5%2010.5%2C42.1%2014.0%2C39.0%2017.5%2C34.3%2021.0%2C35.4%2024.5%2C34.7%2028.0%2C37.0%2031.5%2C39.6%2035.0%2C41.9%2038.5%2C39.0%2042.0%2C41.1%2045.5%2C42.7%2049.0%2C44.4%2052.5%2C42.9%2056.0%2C45.3%2059.5%2C44.5%2063.0%2C44.8%2066.5%2C48.3%2070.0%2C47.2%2073.5%2C50.7%2077.0%2C48.3%2080.5%2C47.3%2084.0%2C45.5%2087.5%2C46.5%2091.0%2C46.4%2094.5%2C44.0%2098.0%2C42.2%20101.5%2C45.2%20105.0%2C41.8%20108.5%2C45.7%20112.0%2C46.8%20115.5%2C47.8%20119.0%2C50.0%20122.5%2C52.5%20126.0%2C53.1%20129.5%2C55.3%20133.0%2C54.9%20136.5%2C54.0%20140.0%2C53.6%20143.5%2C54.5%20147.0%2C52.2%20150.5%2C50.2%20154.0%2C50.1%20157.5%2C46.1%20161.0%2C45.8%20164.5%2C45.5%20168.0%2C44.7%20171.5%2C46.1%20175.0%2C46.4%20178.5%2C48.1%20182.0%2C49.3%20185.5%2C45.9%20189.0%2C43.1%20192.5%2C44.2%20196.0%2C42.6%20199.5%2C43.7%20203.0%2C47.1%20206.5%2C48.0%20210.0%2C49.5%20213.5%2C47.4%20217.0%2C46.9%20220.5%2C45.5%20224.0%2C45.7%20227.5%2C43.7%20231.0%2C44.1%20234.5%2C42.6%20238.0%2C39.9%20241.5%2C39.8%20245.0%2C39.4%20248.5%2C40.9%20252.0%2C38.7%20255.5%2C36.3%20259.0%2C35.0%20262.5%2C37.5%20266.0%2C36.6%20269.5%2C33.6%20273.0%2C33.3%20276.5%2C31.1%20280.0%2C31.3%20283.5%2C28.6%20287.0%2C26.7%20290.5%2C27.2%20294.0%2C27.6%20297.5%2C30.2%20301.0%2C31.1%20304.5%2C28.6%20308.0%2C30.8%20311.5%2C31.1%20315.0%2C30.1%20318.5%2C29.2%20322.0%2C27.6%20325.5%2C30.5%20329.0%2C28.7%20332.5%2C26.4%20336.0%2C26.3%20339.5%2C23.9%20343.0%2C22.5%20346.5%2C20.1%20350.0%2C21.6%20353.5%2C23.8%20357.0%2C24.9%20360.5%2C23.8%20364.0%2C23.9%20367.5%2C22.9%20371.0%2C25.2%20374.5%2C28.5%20378.0%2C27.2%20381.5%2C25.4%20385.0%2C29.0%20388.5%2C31.7%20392.0%2C33.5%20395.5%2C33.6%20399.0%2C34.3%20402.5%2C33.7%20406.0%2C32.3%20409.5%2C32.4%20413.0%2C37.5%20416.5%2C35.9%20420.0%2C38.0%20423.5%2C41.2%20427.0%2C40.3%20430.5%2C38.5%20434.0%2C39.9%20437.5%2C37.6%20441.0%2C40.0%20444.5%2C39.2%20448.0%2C41.8%20451.5%2C40.8%20455.0%2C41.5%20458.5%2C40.6%20462.0%2C40.5%20465.5%2C40.5%20469.0%2C39.6%20472.5%2C42.3%20476.0%2C43.1%20479.5%2C42.2%20483.0%2C44.2%20486.5%2C43.0%20490.0%2C40.3%20493.5%2C39.6%20497.0%2C39.4%20500.5%2C42.8%20504.0%2C40.7%22%20stroke%3D%22%235874b3%22%20stroke-width%3D%221.15%22%20opacity%3D%22.22%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E");background-size:cover;background-position:center}.nav-tile:nth-child(2n){background:linear-gradient(120deg,#f8fbff,#dfe9fa)}.nav-tile:hover,.nav-tile:focus-visible{border-color:#327e9d;background-color:#d9edf7;box-shadow:0 3px 12px #215d7525}.nav-index{font-size:10px;letter-spacing:.16em;color:#376e86;font-weight:700}.nav-title{font-size:16px;font-weight:750;line-height:1.5}.nav-symbol{font:italic 14px Georgia,serif;color:#35637e;align-self:flex-end}.paper{grid-template-columns:36px minmax(0,1fr);gap:12px;padding:16px 0}.paper-no{font-size:14px;color:#176b6c;font-weight:650;padding-top:2px}.paper .authors{margin:0 0 4px;color:#344e60}.paper h3{font-weight:600}.hero .affil a{display:inline;text-underline-offset:5px}.hero .affil a:hover{color:#b5fff7}html{scroll-padding-top:125px}
+@media(max-width:740px){.research-nav{position:relative}.nav-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.nav-tile{min-height:62px;padding:6px 10px}.nav-title{font-size:14px}.nav-symbol{font-size:12px}.paper{grid-template-columns:28px minmax(0,1fr);gap:7px}html{scroll-padding-top:16px}.hero .wrap{gap:20px}.top .wrap{display:flex;min-height:54px}.hero .affil{overflow-wrap:anywhere}}
+
+/* v4 — quieter navigation and non-numbered academic list markers */
+.hero-side{display:flex;flex-direction:column;gap:16px;min-width:0;align-self:center}
+.language-row{display:flex;justify-content:flex-end}
+.hero .language{display:inline-flex;align-items:center;justify-content:center;min-width:100px;min-height:41px;padding:7px 17px;color:#153b57;background:#fff;border:1px solid #cce5eb;border-radius:6px;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 2px 8px #092e4720;transition:background .15s}
+.hero .language:hover,.hero .language:focus-visible{background:#d9f7f6;color:#154b59}
+.nav-tile{min-height:60px;align-items:center;justify-content:center;padding:10px 14px;text-align:center}
+.nav-title{font-size:16px;font-weight:700;text-shadow:0 1px 3px #fff,0 -1px 3px #fff}
+.section-header{justify-content:flex-start;align-items:center;gap:12px}
+.marker{display:inline-flex;align-items:center;justify-content:center;flex:none;width:34px;height:34px;border:1px solid #c6dfe2;border-radius:8px;background:#eff7f8;color:#236b79}
+.marker svg{width:19px;height:19px;display:block}
+.section-marker{width:40px;height:40px;background:#e7f2f5;border-color:#c0d9e3;color:#245b77}
+.section-marker svg{width:22px;height:22px}
+.paper{grid-template-columns:34px minmax(0,1fr);gap:13px}
+.paper-marker{width:29px;height:29px;margin-top:2px;border-radius:6px}
+.paper-marker svg{width:17px;height:17px}
+.event{grid-template-columns:64px minmax(0,1fr);gap:13px}
+.event-date{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.event-marker{width:29px;height:29px;border-radius:6px}
+.event-marker svg{width:17px;height:17px}
+.event-date .year{padding:0;font-size:13px}
+.content .list-simple{list-style:none;padding-left:0}
+.content .list-simple li{position:relative;padding-left:22px}
+.content .list-simple li::before{content:"";width:7px;height:7px;position:absolute;left:5px;top:.68em;background:#3b8590;transform:rotate(45deg);border-radius:1px}
+html{scroll-padding-top:100px}
+@media(max-width:740px){.hero-side{gap:10px}.hero .language{min-height:37px;min-width:90px;padding:5px 13px}.nav-tile{min-height:45px;padding:8px}.nav-title{font-size:14px}.section-header{gap:9px}.section-marker{width:34px;height:34px}.paper{grid-template-columns:28px minmax(0,1fr);gap:9px}.paper-marker{width:25px;height:25px}.event{grid-template-columns:45px minmax(0,1fr);gap:9px}html{scroll-padding-top:16px}}
+
+/* v5 — concise academic headings and a restrained color system */
+.hero .affil{margin-bottom:0}
+.hero .wrap{gap:48px}
+.nav-tile .nav-title{white-space:nowrap;line-height:1.4}
+html[lang="ja"] .nav-title{display:inline-block;min-width:4em;text-align:center}
+.marker-research{color:#176c75;background:#e2f5f4;border-color:#b9e0de}
+.marker-books{color:#795519;background:#fff3d9;border-color:#ead7a8}
+.marker-publications{color:#2d5aa0;background:#eaf1fd;border-color:#c5d6f3}
+.marker-events{color:#23774e;background:#e7f5eb;border-color:#bfe1ca}
+.marker-service{color:#755397;background:#f3ecfa;border-color:#ddcbed}
+.section-marker{border-width:1px}
+.section-marker svg{stroke-width:1.9}
+.journal-link{color:#235e92;text-decoration:underline;text-underline-offset:3px}
+#publications .list-simple li::before{background:#4678bd}
+#service .list-simple li::before{background:#9674b2}
+@media(max-width:740px){.hero .wrap{gap:24px}}
+
+/* Contact details, language selection, and publication links */
+.hero .language {gap:8px}
+.language-marker {width:20px;height:20px;border:0;background:transparent;color:currentColor}
+.language-marker svg {width:20px;height:20px}
+.hero-card {padding:22px 24px;border:1px solid #a9d9dd70;border-radius:14px;background:linear-gradient(135deg,#ffffff1c,#ffffff08);box-shadow:0 12px 28px #08263824}
+.contact-line {display:flex;align-items:flex-start;gap:13px;color:#eefaff;line-height:1.6;font-size:15px}
+.contact-line + .contact-line {border-top:1px solid #ffffff25;padding-top:14px;margin-top:14px}
+.contact-marker {width:34px;height:34px;background:#d0faf21a;border-color:#b8f1e249;color:#bcf6ec}
+.contact-marker svg {width:18px;height:18px}
+.contact-line span:last-child {padding-top:5px}
+.paper .venue .chip {display:inline-block;vertical-align:baseline;margin-left:5px;white-space:nowrap;line-height:1.5}
+#events .event {grid-template-columns:34px minmax(0,1fr)}
+#service .service-list li.journal-item {display:flex;gap:12px;align-items:flex-start;padding-left:0}
+#service .service-list li.journal-item::before {display:none}
+.journal-marker {width:29px;height:29px;border-radius:6px;color:#755397;background:#f3ecfa;border-color:#ddcbed}
+.journal-marker svg {width:17px;height:17px}
+@media(max-width:740px) { .hero-card {padding:18px} #events .event {grid-template-columns:28px minmax(0,1fr)} }
+
+/* Authors and title share one paragraph, with natural wrapping on small screens. */
+.paper h3.paper-heading {margin:0 0 4px;font-size:17px;line-height:1.55}
+.paper .paper-heading .authors {display:inline;margin:0;color:#344e60;font-size:15px;font-weight:400}
+.paper .paper-title {font-weight:600}
+
+/* v8: seminar and workshop pages */
+#events .marker-events {color:#226a72;background:#e8f5f3;border-color:#b7deda}
+body.archive {background:#f3f7f8;color:#203b4b;line-height:1.75}
+.archive .archive-nav {display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border-bottom:1px solid #d9e8eb;padding:13px max(24px,calc((100% - 980px)/2));font-size:14px}
+.archive .archive-nav a {color:#245f70;font-weight:650;text-decoration:none}
+.archive .archive-nav a:hover {text-decoration:underline}
+.archive-hero {position:relative;overflow:hidden;background:linear-gradient(120deg,#15354c,#22626a);color:#fff;padding:38px 24px 42px}
+.archive-hero::after {content:"";position:absolute;right:-85px;top:-140px;width:360px;height:360px;border:1px solid #fff2;border-radius:50%;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff06;pointer-events:none}
+.archive-hero-inner {position:relative;z-index:1;max-width:980px;margin:auto}
+.archive-kicker {margin:0 0 10px;color:#bce3df;font-size:12px;font-weight:700;letter-spacing:.13em}
+.archive-hero h1 {margin:0;color:#fff;max-width:800px;font-family:Georgia,"Noto Serif CJK JP",serif;font-size:clamp(28px,4vw,42px);line-height:1.3;font-weight:600;letter-spacing:-.025em}
+.archive .archive-content {max-width:980px;margin:0 auto;padding:28px 24px 52px}
+.archive .archive-content > h1 {display:none}
+.archive .archive-content > h3 {font-weight:400;font-size:16px;line-height:1.8;margin:0 0 18px}
+.archive .archive-content > section {background:#fff;border:1px solid #dce8eb;border-radius:12px;padding:24px 28px;margin:0 0 18px;box-shadow:0 5px 20px #163d4c08;overflow-wrap:anywhere}
+.archive .archive-content h2 {font-size:clamp(21px,2.3vw,27px);font-family:Georgia,"Noto Serif CJK JP",serif;color:#184961;letter-spacing:0;border:0;border-left:4px solid #4a9997;padding:0 0 0 14px;margin:25px 0 14px}
+.archive .archive-content h2:first-child {margin-top:0}
+.archive .archive-content h3 {color:#1d5364;font-size:17px;margin:20px 0 10px;line-height:1.55}
+.archive .archive-content h3 p {font-size:16px;font-weight:400;color:#314e5c}
+.archive .archive-content p {margin:8px 0 14px}
+.archive .archive-content ul {margin:10px 0 18px;padding-left:24px}
+.archive .archive-content li {padding:7px 0;line-height:1.75}
+.archive .archive-content li+li {border-top:1px solid #e7eff1}
+.archive .archive-content li::marker {color:#5b9b98}
+.archive .archive-content li p {padding:0;margin:8px 0 3px;color:#3c5967}
+.archive .archive-content a {color:#156c79;text-underline-offset:4px;overflow-wrap:anywhere}
+.archive .archive-content a:hover {color:#104a55}
+.archive .archive-content table {border-collapse:collapse;width:100%;max-width:100%;overflow:auto;display:block}
+.archive .archive-content td,.archive .archive-content th {border:1px solid #dce8eb;padding:8px 10px;vertical-align:top}
+@media(max-width:740px) {
+ .archive-hero {padding:30px 18px 34px}
+ .archive .archive-content {padding:18px 14px 36px}
+ .archive .archive-content > section {padding:18px 17px;border-radius:9px}
+ .archive .archive-nav {padding:11px 18px;gap:12px}
+}
+
+.archive .archive-content > br {display:none}

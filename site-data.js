@@ -6,7 +6,7 @@ window.SITE_DATA = {
     "roleJa": "教授",
     "roleEn": "Professor",
     "affiliationJa": "信州大学 理学部 数学科",
-    "affiliationEn": "Department of Mathematical Sciences, Faculty of Science, Shinshu University",
+    "affiliationEn": "Department of Mathematics, Faculty of Science, Shinshu University",
     "addressJa": "〒390-8621 長野県松本市旭3-1-1",
     "addressEn": "3-1-1 Asahi, Matsumoto, Nagano 390-8621, Japan",
     "email": "bxie AT shinshu-u.ac.jp",
@@ -14,10 +14,20 @@ window.SITE_DATA = {
     "urlEn": "https://www.shinshu-u.ac.jp/faculty/science/english/subject/math/",
     "researchJa": "確率解析・確率偏微分方程式",
     "researchEn": "Stochastic analysis & stochastic partial differential equations",
-    "topicsJa": "反射付き確率偏微分方程式、エルゴード性、不変測度、Harnack 不等式",
-    "topicsEn": "Reflected SPDEs, ergodicity, invariant measures, Harnack inequalities",
+    "topicsJa": "反射付き確率偏微分方程式、特異確率偏微分方程式、エルゴード性、不変測度、Harnack 不等式",
+    "topicsEn": "Reflected SPDEs, singular SPDEs, ergodicity, invariant measures, Harnack inequalities",
     "photo": "",
-    "tags": "SPDEs, Stochastic analysis, Ergodic theory"
+    "tags": "SPDEs, Stochastic analysis, Ergodic theory",
+    "universityJa": "信州大学",
+    "universityEn": "Shinshu University",
+    "universityUrlJa": "https://www.shinshu-u.ac.jp/",
+    "universityUrlEn": "https://www.shinshu-u.ac.jp/english/",
+    "facultyJa": "理学部",
+    "facultyEn": "Faculty of Science",
+    "facultyUrlJa": "https://www.shinshu-u.ac.jp/faculty/science/",
+    "facultyUrlEn": "https://www.shinshu-u.ac.jp/faculty/science/en/",
+    "departmentJa": "数学科",
+    "departmentEn": "Department of Mathematics"
   },
   "papers": [
     {
@@ -30,8 +40,8 @@ window.SITE_DATA = {
     },
     {
       "year": "2025",
-      "authors": "D.J. Luo, B. Xie",
-      "title": "G. H. Zhao, Quantitative estimates for SPDEs on the full space with transport noise and Lᵖ-initial data",
+      "authors": "D.J. Luo, B. Xie, G. H. Zhao",
+      "title": "Quantitative estimates for SPDEs on the full space with transport noise and Lᵖ-initial data",
       "venue": "SIAM Journal on Mathematical Analysis 57 (2025), no. 5, 4795-4821",
       "doi": "10.1137/24M1706815",
       "pdf": ""
@@ -87,7 +97,7 @@ window.SITE_DATA = {
     {
       "year": "2019",
       "authors": "M. Niu and B. Xie",
-      "title": "Comparison theorem and decorrelation for stochastic heat equation driven by Lévy space-time white noise",
+      "title": "Comparison theorem and correlation for stochastic heat equations driven by Lévy space-time white noises",
       "venue": "Discrete & Continuous Dynamical Systems - B, 24 (2019), no. 7, 2989–3009",
       "doi": "10.3934/dcdsb.2018296",
       "pdf": ""
@@ -105,7 +115,7 @@ window.SITE_DATA = {
       "authors": "M. Niu and B. Xie",
       "title": "Wang's Harnack inequalities for space-time white noises driven SPDEs with two reflecting walls and their applications",
       "venue": "J. Math. Anal. Appl. 469 (2019), no. 2, 568–593",
-      "doi": "",
+      "doi": "10.1016/j.jmaa.2018.09.029",
       "pdf": ""
     },
     {
@@ -113,7 +123,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "Intermittency for stochastic partial differential equations driven by strongly inhomogeneous space-time white noises",
       "venue": "J. Differential Equations 264 (2018), no. 2, 1050–1079",
-      "doi": "",
+      "doi": "10.1016/j.jde.2017.09.028",
       "pdf": ""
     },
     {
@@ -121,7 +131,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "Some effects of the noise intensity upon non-linear stochastic heat equations on [0,1]",
       "venue": "Stochastic Process. Appl., 126 (2016), 1184–1205",
-      "doi": "",
+      "doi": "10.1016/j.spa.2015.10.014",
       "pdf": ""
     },
     {
@@ -129,7 +139,7 @@ window.SITE_DATA = {
       "authors": "T. Funaki, M. Sasada, M. Sauer and B. Xie",
       "title": "Fluctuations in an evolutional model of two-dimensional Young diagrams",
       "venue": "Stochastic Process. Appl., 123 (2013), 1229–1275",
-      "doi": "",
+      "doi": "10.1016/j.spa.2012.12.005",
       "pdf": ""
     },
     {
@@ -137,7 +147,7 @@ window.SITE_DATA = {
       "authors": "J.-L. Wu and B. Xie",
       "title": "On a Burgers type nonlinear equation perturbed by a pure jump Lévy noise in ℝᵈ",
       "venue": "Bull. Sci. Math., 136 (2012), 484–506",
-      "doi": "",
+      "doi": "10.1016/j.bulsci.2011.07.015",
       "pdf": ""
     },
     {
@@ -145,7 +155,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "Impulsive noise driven 1-dimensional higher order fractional partial differential equations",
       "venue": "Stochastic Analysis and Applications, 30 (2012), 122–145",
-      "doi": "",
+      "doi": "10.1080/07362994.2012.628917",
       "pdf": ""
     },
     {
@@ -153,7 +163,7 @@ window.SITE_DATA = {
       "authors": "M. Niu and B. Xie",
       "title": "Impacts of Gaussian noises on the blow-up times of nonlinear stochastic partial differential equations",
       "venue": "Nonlinear Analysis: Real World Applications, 13 (2012), 1346–1352",
-      "doi": "",
+      "doi": "10.1016/j.nonrwa.2011.10.011",
       "pdf": ""
     },
     {
@@ -161,7 +171,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "Uniqueness of Invariant Measures of Infinite Dimensional Stochastic Differential Equations Driven by Lévy Noises",
       "venue": "Potential Analysis, 36 (2012), 35–66",
-      "doi": "",
+      "doi": "10.1007/s11118-011-9220-6",
       "pdf": ""
     },
     {
@@ -177,7 +187,7 @@ window.SITE_DATA = {
       "authors": "M. Niu and B. Xie",
       "title": "Regularity of a fractional partial differential equation driven by space-time white noise",
       "venue": "Proc. Amer. Math. Soc., 138 (2010), 1479–1489",
-      "doi": "",
+      "doi": "10.1090/S0002-9939-09-10197-1",
       "pdf": ""
     },
     {
@@ -185,7 +195,7 @@ window.SITE_DATA = {
       "authors": "T. Funaki and B. Xie",
       "title": "A stochastic heat equation with the distributions of Lévy processes as its invariant measures",
       "venue": "Stochastic Process. Appl., 119 (2009), 307–326",
-      "doi": "",
+      "doi": "10.1016/j.spa.2008.02.007",
       "pdf": ""
     },
     {
@@ -193,7 +203,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "On pathwise uniqueness of stochastic evolution equations in Hilbert spaces",
       "venue": "J. Math. Anal. Appl. 344 (2008), no. 1, 204–216",
-      "doi": "",
+      "doi": "10.1016/j.jmaa.2008.02.039",
       "pdf": ""
     },
     {
@@ -201,7 +211,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "The moment and almost surely exponential stability of stochastic heat equations",
       "venue": "Proc. Amer. Math. Soc. 136 (2008), no. 10, 3627–3634",
-      "doi": "",
+      "doi": "10.1090/S0002-9939-08-09458-6",
       "pdf": ""
     },
     {
@@ -209,7 +219,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "Stochastic differential equations with non-Lipschitz coefficients in Hilbert spaces",
       "venue": "Stoch. Anal. Appl., 26 (2008), 408–433",
-      "doi": "",
+      "doi": "10.1080/07362990701420100",
       "pdf": ""
     },
     {
@@ -217,7 +227,7 @@ window.SITE_DATA = {
       "authors": "B. Xie",
       "title": "The stochastic parabolic partial differential equation with non-Lipschitz coefficients on the unbounded domain",
       "venue": "J. Math. Anal. Appl., 339 (2008), 705–718",
-      "doi": "",
+      "doi": "10.1016/j.jmaa.2007.07.035",
       "pdf": ""
     },
     {
@@ -225,7 +235,7 @@ window.SITE_DATA = {
       "authors": "L. Lei, L.-M. Wu and B. Xie",
       "title": "Large Deviations and Deviation Inequality for Kernel Density Estimator in L¹(ℝᵈ)-distance",
       "venue": "Development of Modern Statistics and Related Topics, Ser. Biostat., 1 (2003), 89–97, World Sci. Publishing",
-      "doi": "",
+      "doi": "10.1142/9789812796707_0007",
       "pdf": ""
     },
     {
@@ -338,22 +348,36 @@ window.SITE_DATA = {
   ],
   "services": [
     {
-      "text": "Stochastics and Partial Differential Equations: Analysis and Computations, Springer, Editor, 2024 –-."
+      "text": "Stochastics and Partial Differential Equations: Analysis and Computations, Springer, Editor, 2024 –-.",
+      "kind": "journal",
+      "textEn": "Stochastics and Partial Differential Equations: Analysis and Computations, Springer, Editor, 2024 –-."
     },
     {
-      "text": "MSJ Sugaku Tsushin, Editorial committee member, April 2023 – March 2024."
+      "text": "MSJ Sugaku Tsushin, Editorial committee member, April 2023 – March 2024.",
+      "kind": "journal",
+      "textEn": "MSJ Sugaku Tsushin, Editorial committee member, April 2023 – March 2024.",
+      "textJa": "日本数学会『数学通信』編集委員，2023年4月～2024年3月。"
     },
     {
-      "text": "MSJ Sugaku Tsushin, Non-permanent Editorial committee member, April 2024 - March 2025."
+      "text": "MSJ Sugaku Tsushin, Non-permanent Editorial committee member, April 2024 - March 2025.",
+      "kind": "journal",
+      "textEn": "MSJ Sugaku Tsushin, Non-permanent Editorial committee member, April 2024 - March 2025.",
+      "textJa": "日本数学会『数学通信』非常任編集委員，2024年4月～2025年3月。"
     },
     {
-      "text": "Regional delegate, Mathematical Society of Japan, March 2022 - February 2023."
+      "text": "Regional delegate, Mathematical Society of Japan, March 2022 - February 2023.",
+      "textEn": "Regional delegate, Mathematical Society of Japan, March 2022 - February 2023.",
+      "textJa": "日本数学会 地方区代議員，2022年3月～2023年2月。"
     },
     {
-      "text": "National delegate, Mathematical Society of Japan, March 2023 - February 2024."
+      "text": "National delegate, Mathematical Society of Japan, March 2023 - February 2024.",
+      "textEn": "National delegate, Mathematical Society of Japan, March 2023 - February 2024.",
+      "textJa": "日本数学会 全国区代議員（評議員），2023年3月～2024年2月。"
     },
     {
-      "text": "Mathematical Reviews Reviewer, American Mathematical Society, 2008 –-."
+      "text": "Mathematical Reviews Reviewer, American Mathematical Society, 2008 –-.",
+      "textEn": "Mathematical Reviews Reviewer, American Mathematical Society, 2008 –-.",
+      "textJa": "米国数学会 Mathematical Reviews レビュアー，2008年～現在。"
     }
   ],
   "news": []
