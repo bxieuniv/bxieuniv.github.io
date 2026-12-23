@@ -343,7 +343,7 @@ window.SITE_DATA = {
       "detailEn": "Iwanami Shoten, March 2019",
       "isbn": "9784000298254",
       "image": "spdes-cover.jpg",
-      "url": ""
+      "url": "https://www.iwanami.co.jp/book/b440419.html"
     }
   ],
   "services": [
@@ -380,5 +380,6 @@ window.SITE_DATA = {
       "textJa": "米国数学会 Mathematical Reviews レビュアー，2008年～現在。"
     }
   ],
-  "news": []
+  "news": [],
+  "visibility": {}
 };
