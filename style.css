@@ -165,3 +165,11 @@ body.archive {background:#f3f7f8;color:#203b4b;line-height:1.75}
 
 /* Inline mathematical notation in publication titles */
 .paper-title math {font-size:1em;vertical-align:middle}
+
+/* Compact formulas use ordinary HTML and work without browser MathML support. */
+.paper-title .formula{display:inline;white-space:nowrap;font-family:Georgia,"Times New Roman",serif;font-size:1em;font-weight:400}
+.paper-title .radical{display:inline-flex;align-items:baseline;vertical-align:baseline;white-space:nowrap}
+.paper-title .radical-sign{font-family:"Times New Roman",serif;font-size:1.12em;line-height:1;margin-right:-.02em}
+.paper-title .radicand{border-top:1px solid currentColor;padding:0 .04em;line-height:1.05}
+.paper-title .math-simple{white-space:nowrap;font-family:Georgia,"Times New Roman",serif;font-weight:400}
+.paper-title .math-simple sup{font-size:.68em;line-height:0;vertical-align:super}
